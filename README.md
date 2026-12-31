@@ -54,6 +54,7 @@ Content Management Systems (CMS) make it easier to create, manage, and publish c
 - [CloudCannon](https://cloudcannon.com/) – Visual editing for static site generators.
 - [Stackbit](https://www.stackbit.com/) – Visual interface for headless sites.
 - [Publii](https://getpublii.com/) – Static CMS for personal and business sites.
+- [Surreal CMS](https://www.surrealcms.com/) – Hosted content management system for existing HTML websites, with browser-based visual editing of designated content regions, revision history, reusable blocks, and direct publishing through FTP, SFTP, WebDAV, and S3-compatible storage.
 
 ## Enterprise CMS
 
