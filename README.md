@@ -47,6 +47,7 @@ Content Management Systems (CMS) make it easier to create, manage, and publish c
 - [TinaCMS](https://tina.io/) – Git-backed CMS for Markdown and Next.js.
 - [Netlify CMS](https://www.netlifycms.org/) – Static site CMS built for Git workflows.
 - [Cockpit CMS](https://getcockpit.com/) – Self-hosted, API-driven CMS.
+- [pH7Builder](https://ph7builder.com/) – Self-hosted, MIT-licensed PHP CMS for dating, matchmaking, and community sites with profiles, messaging, and moderation tools.
 
 ## Static Site CMS
 
